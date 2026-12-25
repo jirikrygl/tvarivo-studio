@@ -71,7 +71,7 @@
 @media(max-width:420px){.order-date-row{grid-template-columns:1fr}.order-summary-list div{gap:8px}.order-confirm{gap:13px}.confirm-icon{flex-basis:34px;height:34px;font-size:19px}.order-panel{padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service-pick span,.btn{transition:none}}
 
-</style></head>
+.email-preview{margin:1rem 0;padding:1rem;border:1px solid currentColor;border-radius:12px}.email-preview summary{cursor:pointer;font-weight:600}.email-preview pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;line-height:1.6;margin:.8rem 0 0}.order-fields input[type=email]{width:100%;padding:.8rem;border:1px solid #999;border-radius:8px;background:transparent;color:inherit;font:inherit;box-sizing:border-box}</style></head>
 <body>
 <main id="studio">
 <div class="notice">Veřejná ukázka připravovaného studia · Nejde o aktivní obchodní nabídku.</div>
@@ -112,13 +112,14 @@
    <dl class="order-summary-list" id="bike-lines"></dl>
    <div class="order-total"><span>Orientační cena</span><output id="bikeout" aria-live="polite"></output></div>
    <p class="order-field-help">Modelová cena, žádná platba se neprovádí.</p>
+   <div class="order-fields"><label for="bike-email">E-mail pro potvrzení</label><input id="bike-email" type="email" required maxlength="254" placeholder="napr@example.com" aria-describedby="bike-email-help"><p class="order-field-help" id="bike-email-help">Pro demo použijte fiktivní adresu. E-mail se nikam neodesílá.</p></div>
    <button class="btn order-submit" type="submit">Vytvořit testovací rezervaci <span aria-hidden="true">→</span></button>
    <p class="demo-warning">Ukázková objednávka. Neposíláme žádné údaje ani nerezervujeme skutečný termín.</p>
   </div>
  </form>
  <div class="order-confirm" id="bike-confirmation" hidden tabindex="-1" aria-live="polite">
    <div class="confirm-icon" aria-hidden="true">✓</div><div class="confirm-content"><h3>Testovací rezervace servisu vytvořena</h3>
-   <p id="bike-confirm-text"></p><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
+   <p id="bike-confirm-text"></p><details class="email-preview" open><summary>Náhled potvrzovacího e-mailu (neodesláno)</summary><pre id="bike-email-preview"></pre></details><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
    <button type="button" class="order-edit" data-edit="bike">Upravit výběr</button></div>
  </div>
 </section><footer class="demo-footer">Za otočkou · Fiktivní ukázka vytvořená pro Tvarivo Studio.</footer></div></section>
@@ -142,13 +143,14 @@
    <dl class="order-summary-list" id="lang-lines"></dl>
    <div class="order-total"><span>Cena balíčku</span><output id="langout" aria-live="polite"></output></div>
    <p class="order-field-help">Modelová cena, žádná platba se neprovádí.</p>
+   <div class="order-fields"><label for="lang-email">E-mail pro potvrzení</label><input id="lang-email" type="email" required maxlength="254" placeholder="napr@example.com" aria-describedby="lang-email-help"><p class="order-field-help" id="lang-email-help">Pro demo použijte fiktivní adresu. E-mail se nikam neodesílá.</p></div>
    <button class="btn order-submit" type="submit">Vytvořit testovací přihlášku <span aria-hidden="true">→</span></button>
    <p class="demo-warning">Ukázková objednávka. Neposíláme žádné údaje ani nerezervujeme skutečný termín.</p>
   </div>
  </form>
  <div class="order-confirm" id="lang-confirmation" hidden tabindex="-1" aria-live="polite">
    <div class="confirm-icon" aria-hidden="true">✓</div><div class="confirm-content"><h3>Testovací přihláška vytvořena</h3>
-   <p id="lang-confirm-text"></p><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
+   <p id="lang-confirm-text"></p><details class="email-preview" open><summary>Náhled potvrzovacího e-mailu (neodesláno)</summary><pre id="lang-email-preview"></pre></details><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
    <button type="button" class="order-edit" data-edit="lang">Upravit výběr</button></div>
  </div>
 </section><footer class="demo-footer">Řekni to · Fiktivní ukázka vytvořená pro Tvarivo Studio.</footer></div></section>
@@ -172,13 +174,14 @@
    <dl class="order-summary-list" id="apex-lines"></dl>
    <div class="order-total"><span>Orientační cena</span><output id="apexout" aria-live="polite"></output></div>
    <p class="order-field-help">Modelová cena, žádná platba se neprovádí.</p>
+   <div class="order-fields"><label for="apex-email">E-mail pro potvrzení</label><input id="apex-email" type="email" required maxlength="254" placeholder="napr@example.com" aria-describedby="apex-email-help"><p class="order-field-help" id="apex-email-help">Pro demo použijte fiktivní adresu. E-mail se nikam neodesílá.</p></div>
    <button class="btn order-submit" type="submit">Vytvořit testovací rezervaci <span aria-hidden="true">→</span></button>
    <p class="demo-warning">Ukázková objednávka. Neposíláme žádné údaje ani nerezervujeme skutečný termín.</p>
   </div>
  </form>
  <div class="order-confirm" id="apex-confirmation" hidden tabindex="-1" aria-live="polite">
    <div class="confirm-icon" aria-hidden="true">✓</div><div class="confirm-content"><h3>Testovací rezervace autoservisu vytvořena</h3>
-   <p id="apex-confirm-text"></p><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
+   <p id="apex-confirm-text"></p><details class="email-preview" open><summary>Náhled potvrzovacího e-mailu (neodesláno)</summary><pre id="apex-email-preview"></pre></details><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
    <button type="button" class="order-edit" data-edit="apex">Upravit výběr</button></div>
  </div>
 </section><footer class="demo-footer">APEX Garage · Fiktivní koncept pro Tvarivo Studio.</footer></div></section><section class="demo new-demo maison-demo" hidden="" id="maison"><div class="demobar"><button class="back">Zpět do portfolia</button><span>Fiktivní podnik · interaktivní demo</span></div><div class="shell"><div class="demo-head"><a class="db" href="#maison-top">Maison Hair</a><nav><a href="#maison-services">Služby</a><a href="#maison-calc">Rezervace</a></nav></div></div><div class="demo-hero" id="maison-top"><div class="shell"><div class="new-kicker">Kadeřnictví / KONCEPT</div><h1>Krása v jednoduchosti.</h1><p>Čas pro vás a váš osobní styl.</p><a class="btn" href="#maison-calc">Rezervovat péči</a><div aria-hidden="true" class="new-art">M / HAIR</div><p class="photo-note">Ilustrační fotografie · Unsplash</p></div></div><div class="shell"><section class="dsection" id="maison-services"><h2>Služby</h2><div class="service-grid"><article class="service"><h3>Střih</h3><strong>790 Kč</strong><button type="button" class="service-pick" data-pick="790" data-for="maison">Rezervovat péči <span aria-hidden="true">→</span></button></article><article class="service"><h3>Styling</h3><strong>590 Kč</strong><button type="button" class="service-pick" data-pick="590" data-for="maison">Rezervovat péči <span aria-hidden="true">→</span></button></article><article class="service"><h3>Barvení</h3><strong>1 690 Kč</strong><button type="button" class="service-pick" data-pick="1690" data-for="maison">Rezervovat péči <span aria-hidden="true">→</span></button></article></div></section>
@@ -201,13 +204,14 @@
    <dl class="order-summary-list" id="maison-lines"></dl>
    <div class="order-total"><span>Orientační cena</span><output id="maisonout" aria-live="polite"></output></div>
    <p class="order-field-help">Modelová cena, žádná platba se neprovádí.</p>
+   <div class="order-fields"><label for="maison-email">E-mail pro potvrzení</label><input id="maison-email" type="email" required maxlength="254" placeholder="napr@example.com" aria-describedby="maison-email-help"><p class="order-field-help" id="maison-email-help">Pro demo použijte fiktivní adresu. E-mail se nikam neodesílá.</p></div>
    <button class="btn order-submit" type="submit">Vytvořit testovací rezervaci <span aria-hidden="true">→</span></button>
    <p class="demo-warning">Ukázková objednávka. Neposíláme žádné údaje ani nerezervujeme skutečný termín.</p>
   </div>
  </form>
  <div class="order-confirm" id="maison-confirmation" hidden tabindex="-1" aria-live="polite">
    <div class="confirm-icon" aria-hidden="true">✓</div><div class="confirm-content"><h3>Testovací rezervace salonu vytvořena</h3>
-   <p id="maison-confirm-text"></p><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
+   <p id="maison-confirm-text"></p><details class="email-preview" open><summary>Náhled potvrzovacího e-mailu (neodesláno)</summary><pre id="maison-email-preview"></pre></details><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
    <button type="button" class="order-edit" data-edit="maison">Upravit výběr</button></div>
  </div>
 </section><footer class="demo-footer">Maison Hair · Fiktivní koncept pro Tvarivo Studio.</footer></div></section><section class="demo new-demo fortis-demo" hidden="" id="fortis"><div class="demobar"><button class="back">Zpět do portfolia</button><span>Fiktivní podnik · interaktivní demo</span></div><div class="shell"><div class="demo-head"><a class="db" href="#fortis-top">FORTIS Stav</a><nav><a href="#fortis-services">Služby</a><a href="#fortis-calc">Poptávka</a></nav></div></div><div class="demo-hero" id="fortis-top"><div class="shell"><div class="new-kicker">Stavební firma / KONCEPT</div><h1>Pevné základy. Čistá práce.</h1><p>Rekonstrukce a stavební řešení od návrhu po dokončení.</p><a class="btn" href="#fortis-calc">Připravit poptávku</a><div aria-hidden="true" class="new-art">F / STAV</div><p class="photo-note">Ilustrační fotografie · Unsplash</p></div></div><div class="shell"><section class="dsection" id="fortis-services"><h2>Služby</h2><div class="service-grid"><article class="service"><h3>Malování / m²</h3><strong>120 Kč</strong><button type="button" class="service-pick" data-pick="120" data-for="fortis">Připravit poptávku <span aria-hidden="true">→</span></button></article><article class="service"><h3>Pokládka podlahy / m²</h3><strong>450 Kč</strong><button type="button" class="service-pick" data-pick="450" data-for="fortis">Připravit poptávku <span aria-hidden="true">→</span></button></article><article class="service"><h3>Obklady / m²</h3><strong>690 Kč</strong><button type="button" class="service-pick" data-pick="690" data-for="fortis">Připravit poptávku <span aria-hidden="true">→</span></button></article></div></section>
@@ -230,13 +234,14 @@
    <dl class="order-summary-list" id="fortis-lines"></dl>
    <div class="order-total"><span>Orientační rozpočet</span><output id="fortisout" aria-live="polite"></output></div>
    <p class="order-field-help">Konečná cena se stanovuje podle rozsahu a materiálu.</p>
+   <div class="order-fields"><label for="fortis-email">E-mail pro potvrzení</label><input id="fortis-email" type="email" required maxlength="254" placeholder="napr@example.com" aria-describedby="fortis-email-help"><p class="order-field-help" id="fortis-email-help">Pro demo použijte fiktivní adresu. E-mail se nikam neodesílá.</p></div>
    <button class="btn order-submit" type="submit">Vytvořit testovací poptávku <span aria-hidden="true">→</span></button>
    <p class="demo-warning">Ukázková objednávka. Neposíláme žádné údaje ani nerezervujeme skutečný termín.</p>
   </div>
  </form>
  <div class="order-confirm" id="fortis-confirmation" hidden tabindex="-1" aria-live="polite">
    <div class="confirm-icon" aria-hidden="true">✓</div><div class="confirm-content"><h3>Testovací poptávka vytvořena</h3>
-   <p id="fortis-confirm-text"></p><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
+   <p id="fortis-confirm-text"></p><details class="email-preview" open><summary>Náhled potvrzovacího e-mailu (neodesláno)</summary><pre id="fortis-email-preview"></pre></details><p class="confirm-disclaimer">Toto je pouze fiktivní potvrzení. Nic nebylo odesláno ani zaplaceno.</p>
    <button type="button" class="order-edit" data-edit="fortis">Upravit výběr</button></div>
  </div>
 </section><footer class="demo-footer">FORTIS Stav · Fiktivní koncept pro Tvarivo Studio.</footer></div></section><script>
@@ -250,7 +255,7 @@ window.addEventListener('hashchange',route);route();
 document.querySelectorAll('.choose').forEach(b=>b.onclick=()=>{$('package').value=b.dataset.plan;location.hash='contact';$('company').focus({preventScroll:true})});
 $('brief').addEventListener('submit',e=>{e.preventDefault();const p=$('package').value;const prices={Start:'2 990 Kč',Firma:'4 990 Kč',Údržba:'390 Kč/měsíc'};$('brieftext').textContent='Testovací poptávka\nPodnik: '+$('company').value.trim()+'\nBalíček: '+p+(prices[p]?' ('+prices[p]+')':'')+'\nPožadavky: '+$('needs').value.trim()+'\n\nTento návrh nebyl odeslán.';$('briefresult').hidden=false;$('copymsg').textContent='' });
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('brieftext').textContent);$('copymsg').textContent='Text zkopírován.'}catch{const sel=getSelection(), range=document.createRange();range.selectNodeContents($('brieftext'));sel.removeAllRanges();sel.addRange(range);$('copymsg').textContent='Text je označený. Zkopírujte ho ručně.'}};
-/* Local-only preview; no network, personal information, payments or storage. */
+/* Local-only preview; email stays in the page, no transmission or storage. */
 const bookingConfig={
   bike:{name:'Za otočkou',service:'bikeplan',extra:'bikeadd',extraPrice:190,extras:'Mytí kola',details:[['Typ kola','bike-kind']],slots:['09:00','10:00','11:30','13:00','14:30','16:00']},
   lang:{name:'Řekni to',service:'course',details:[['Jazyk','language'],['Počet lekcí','lessons'],['Úroveň','lang-level'],['Forma','lang-format']],slots:['09:00','11:00','14:00','15:30','17:00','18:30']},
@@ -327,6 +332,7 @@ for(const [key,cfg] of Object.entries(bookingConfig)){
    updateSummary(key);
    const detail=Array.from($(key+'-lines').querySelectorAll('div')).map(d=>d.querySelector('dt').textContent+': '+d.querySelector('dd').textContent).join(' · ');
    $(key+'-confirm-text').textContent=cfg.name+' — '+detail+' · '+cz(modelPrice(key));
+   $(key+'-email-preview').textContent='Komu: '+$(key+'-email').value+'\nPředmět: '+cfg.name+' – testovací potvrzení\n\nDobrý den,\n děkujeme za váš výběr.\n\n'+detail.replaceAll(' · ','\n')+'\nOrientační cena: '+cz(modelPrice(key))+'\n\nToto je pouze ukázka, nikoli skutečná rezervace.\n'+cfg.name;
    confirm.hidden=false;confirm.focus({preventScroll:true});confirm.scrollIntoView({block:'center',behavior:'smooth'});
  });
 }
